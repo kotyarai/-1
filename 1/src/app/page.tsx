@@ -1,0 +1,2 @@
+import Catalog from '@/components/Catalog';
+export default function Home(){return <><div className="mb-8"><p className="mb-2 text-sm font-bold uppercase tracking-widest text-indigo-600">Учебная программа</p><h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">Каталог учебных модулей</h1><p className="mt-3 max-w-2xl leading-7 text-slate-600">Выберите направление, найдите нужный модуль и изучите его содержание.</p></div><Catalog/></>}
